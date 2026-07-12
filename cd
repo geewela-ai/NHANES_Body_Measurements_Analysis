@@ -1,0 +1,12 @@
+
+Description:
+
+Usage:
+  dotnet project [command] [options]
+
+Options:
+  -?, -h, --help  Show command line help.
+
+Commands:
+  convert <file>  Convert a file-based program to a project-based program.
+
